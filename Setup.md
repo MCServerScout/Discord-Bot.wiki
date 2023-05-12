@@ -1,6 +1,8 @@
 # Prerequisites
 
 * Python>=3.10
+* Read and understand the [Terms Of Service](https://github.com/ServerScout-bust-cosmic-trespass/Discord-Bot/blob/main/TOS.md)
+* Read and understand the [Privacy Policy](https://github.com/ServerScout-bust-cosmic-trespass/Discord-Bot/blob/main/PRIVACY.md)
 
 # Automatic Setup
 
