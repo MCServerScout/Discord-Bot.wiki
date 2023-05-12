@@ -4,9 +4,23 @@
 
 # Automatic Setup
 
-1. Clone the repo or download the zip file
-2. Run the file `setup.py` via `python3 setup.py`
-3. Open `privVars.py` and set the variables `MONGO_URL`, `DISCORD_WEBHOOK`, and `DISCORD_TOKEN`
+1. Download the file named `botHandler` [HERE](https://raw.githubusercontent.com/ServerScout-bust-cosmic-trespass/Discord-Bot/main/botHandler.pyw)
+2. Make your file so that `botHandler.pyw` and `privVars.py` are in the same folder:
+```
+folderNameHere
+│   botHandler.pyw
+│   privVars.py
+│
+└───Discord-Bot
+```
+3. Edit or create a file called `privVars.py` so that it contains the following text:
+```
+DISCORD_WEBHOOK = "https://discord.com/api/webhooks/..."
+DISCORD_TOKEN = "..."
+MONGO_URL = "mongodb+srv://Pilot1782:Hunter2@something.jsienoc.mongodb.net/?retryWrites=true&w=majority&authMechanism=DEFAULT"
+```
+3.5. Edit the variables to be those associated with the bot and db.
+4. Run the file `botHandler.pyw` via `python3 botHandler.pyw`
 
 # Manual Setup
 
