@@ -39,3 +39,12 @@ MONGO_URL = "mongodb+srv://Pilot1782:Hunter2@something.jsienoc.mongodb.net/?retr
 ## Continuous
 
 * Run the file `botHandler.py`
+
+# `privVars.py` Additional settings
+
+* `DEBUG = False`
+  * Whether to use debugging in the log, this will add a lot more to the log file and can be used if you have issues.
+* `db_name = "MCSS"`
+  * The name of the cluster
+* `col_name = "scannedServers`
+  * The name of the collection
