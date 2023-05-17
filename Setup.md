@@ -16,7 +16,7 @@ folderNameHere
 └───Discord-Bot
 ```
 3. Edit or create a file called `privVars.py` so that it contains the following text:
-```
+```python
 DISCORD_WEBHOOK = "https://discord.com/api/webhooks/..."
 DISCORD_TOKEN = "..."
 MONGO_URL = "mongodb+srv://Pilot1782:Hunter2@something.jsienoc.mongodb.net/?retryWrites=true&w=majority&authMechanism=DEFAULT"
