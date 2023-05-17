@@ -42,6 +42,10 @@ MONGO_URL = "mongodb+srv://Pilot1782:Hunter2@something.jsienoc.mongodb.net/?retr
 
 * Run the file `botHandler.py`
 
+## Once
+
+* Run the file `main.pyw`
+
 # `privVars.py` Additional settings
 
 * `DEBUG = False`
