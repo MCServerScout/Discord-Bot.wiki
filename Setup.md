@@ -6,7 +6,7 @@
 
 # Automatic Setup
 
-1. Download the file named `botHandler` [HERE](https://raw.githubusercontent.com/ServerScout-bust-cosmic-trespass/Discord-Bot/main/botHandler.pyw)
+1. Download the file named `botHandler` [HERE](https://raw.githubusercontent.com/ServerScout-bust-cosmic-trespass/Discord-Bot/master/botHandler.pyw)
 2. Make your file so that `botHandler.pyw` and `privVars.py` are in the same folder:
 ```
 folderNameHere
