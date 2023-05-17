@@ -48,3 +48,6 @@ MONGO_URL = "mongodb+srv://Pilot1782:Hunter2@something.jsienoc.mongodb.net/?retr
   * The name of the cluster
 * `col_name = "scannedServers`
   * The name of the collection
+* Twitch settings, these are not required but add more functionality to the bot
+  * `client_id = ""`
+  * `client_secret = ""`
