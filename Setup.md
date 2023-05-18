@@ -57,3 +57,5 @@ MONGO_URL = "mongodb+srv://Pilot1782:Hunter2@something.jsienoc.mongodb.net/?retr
 * Twitch settings, these are not required but add more functionality to the bot
   * `client_id = ""`
   * `client_secret = ""`
+* `IP_INFO_TOKEN = ""`
+  * the token from `ipinfo.io` for location gathering
