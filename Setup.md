@@ -4,12 +4,12 @@
 * linux (for the botHandler)
   * `unzip` must be installed
 * Pre-setup database
-* Read and understand the [Terms Of Service](https://github.com/ServerScout-bust-cosmic-trespass/Discord-Bot/blob/main/TOS.md)
-* Read and understand the [Privacy Policy](https://github.com/ServerScout-bust-cosmic-trespass/Discord-Bot/blob/main/PRIVACY.md)
+* Read and understand the [Terms Of Service](https://github.com/MCServerScout/Discord-Bot/blob/master/TOS.md)
+* Read and understand the [Privacy Policy](https://github.com/MCServerScout/Discord-Bot/blob/master/PRIVACY.md)
 
 # Automatic Setup
 
-1. Download the file named `botHandler` [HERE](https://raw.githubusercontent.com/ServerScout-bust-cosmic-trespass/Discord-Bot/master/botHandler.pyw)
+1. Download the file named `botHandler` [HERE](https://raw.githubusercontent.com/MCServerScout/Discord-Bot/master/botHandler.pyw)
 2. Make your file so that `botHandler.pyw` and `privVars.py` are in the same folder:
 ```
 folderNameHere
@@ -18,24 +18,44 @@ folderNameHere
 │
 └───Discord-Bot
 ```
-3. Edit or create a file called `privVars.py` so that it contains the following text:
+3. Create and edit a file named '''privVars.py''' and paste the following text:
 ```python
-DISCORD_WEBHOOK = "https://discord.com/api/webhooks/..."
+# any variable with a default value is optional, while those with '...' are required
 DISCORD_TOKEN = "..."
-MONGO_URL = "mongodb+srv://Pilot1782:Hunter2@something.jsienoc.mongodb.net/?retryWrites=true&w=majority&authMechanism=DEFAULT"
+DISCORD_WEBHOOK = "..."
+MONGO_URL = "..."
+# db_name = "MCSS"  # optional
+# col_name = "scannedServers"  # optional
+client_id = "..."  # twitch client id
+client_secret = "..."  # twitch client secret
+# DEBUG = False  # optional
+IP_INFO_TOKEN = "..."  # ipinfo.io token
+
+# scanner settings
+max_threads = 10
+max_pps = 1000
 ```
-3.5. Edit the variables to be those associated with the bot and db.
-4. Run the file `botHandler.pyw` via `python3 botHandler.pyw`
+4. Edit the variables such that they contain the correct information.
+
+5. Run the file `botHandler.pyw` via `python3 botHandler.pyw`
 
 # Manual Setup
 
 1. Clone the repo or download the zip file
-2. Install the reqs, via `pip install -r requirements.txt`
-3. Create a file named `privVars.py` and create three variables
-* `MONGO_URL`
-* `DISCORD_WEBHOOK`
-* `DISCORD_TOKEN`
-4. Set the variables accordingly
+2. Run the script 'setup.py' with the following command:
+
+```shell
+python3 setup.py
+```
+
+## Note:
+
+The command for python might be under a different name, here are the most common names if `python3` doesn't work:
+- `python`
+- `py`
+- `py3`
+
+4. Open the file `setup.py` and edit the variables that have `...` as their value to the correct values
 
 # Running the bot
 
@@ -59,4 +79,8 @@ MONGO_URL = "mongodb+srv://Pilot1782:Hunter2@something.jsienoc.mongodb.net/?retr
   * `client_id = ""`
   * `client_secret = ""`
 * `IP_INFO_TOKEN = ""`
-  * the token from `ipinfo.io` for location gathering
+  * The token from `ipinfo.io` for location gathering
+* `max_threads`  = 10`
+  * Determines the maximum number of threads the scanner can use
+* `max_pps = 1000`
+  * Determines the maximum number of pings the scanner can send
