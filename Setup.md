@@ -18,7 +18,7 @@ folderNameHere
 │
 └───Discord-Bot
 ```
-3. Create and edit a file named '''privVars.py''' and paste the following text:
+3. Create and edit a file named ```privVars.py``` and paste the following text:
 ```python
 # any variable with a default value is optional, while those with '...' are required
 DISCORD_TOKEN = "..."
