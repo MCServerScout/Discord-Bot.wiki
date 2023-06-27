@@ -80,7 +80,7 @@ The command for python might be under a different name, here are the most common
   * `client_secret = ""`
 * `IP_INFO_TOKEN = ""`
   * The token from `ipinfo.io` for location gathering
-* `max_threads`  = 10`
+* `max_threads  = 10`
   * Determines the maximum number of threads the scanner can use
 * `max_pps = 1000`
   * Determines the maximum number of pings the scanner can send
