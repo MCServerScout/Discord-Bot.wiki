@@ -20,20 +20,38 @@ folderNameHere
 ```
 3. Create and edit a file named ```privVars.py``` and paste the following text:
 ```python
-# any variable with a default value is optional, while those with '...' are required
-DISCORD_TOKEN = "..."
 DISCORD_WEBHOOK = "..."
-MONGO_URL = "..."
-# db_name = "MCSS"  # optional
-# col_name = "scannedServers"  # optional
-client_id = "..."  # twitch client id
-client_secret = "..."  # twitch client secret
-# DEBUG = False  # optional
-IP_INFO_TOKEN = "..."  # ipinfo.io token
+DISCORD_TOKEN = (
+    "Very Secret Token"
+)
+MONGO_URL = "mongodb://pilot1782:Hunter2@127.0.0.1:27017"
+db_name = "MCSS"
+col_name = "scannedServers"
+client_id = "..."
+client_secret = "..."
+DEBUG = False
+IP_INFO_TOKEN = "..."
 
 # scanner settings
 max_threads = 10
-max_pps = 1000
+max_pps = 3000
+
+# fun settings
+cstats = "..."
+
+# Azure AD settings
+azure_client_id = "..."
+azure_redirect_uri = "..."
+
+# error logging
+SENTRY_TOKEN = "..."
+
+SENTRY_URI = "..."
+
+# handler settings
+dev = True
+target = "scanner"
+autoupdate = True
 ```
 4. Edit the variables such that they contain the correct information.
 
@@ -69,20 +87,55 @@ The command for python might be under a different name, here are the most common
 
 # `privVars.py` Additional settings
 
+## General
+
 * `DEBUG = False`
   * Whether to use debugging in the log, this will add a lot more to the log file and can be used if you have issues.
+* `cstats: str`
+  * Adds a custom field to the stats message
+
+## Database
+
 * `db_name = "MCSS"`
   * The name of the cluster
 * `col_name = "scannedServers`
   * The name of the collection
+
+## Twitch API
+
 * Twitch settings, these are not required but add more functionality to the bot
-  * `client_id = ""`
-  * `client_secret = ""`
-* `IP_INFO_TOKEN = ""`
+  * `client_id: str`
+  * `client_secret: str`
+
+## [IPInfo](https://ipinfo.io) API
+
+* `IP_INFO_TOKEN: str`
   * The token from `ipinfo.io` for location gathering
+
+## Scanner
+
 * `max_threads  = 10`
   * Determines the maximum number of threads the scanner can use
 * `max_pps = 1000`
   * Determines the maximum number of pings the scanner can send
-* `cstats = ""`
-  * Adds a custom field to the stats message
+
+## Azure Application
+
+* `azure_client_id: str`
+* `azure_redirect_uri: str`
+  * Both of these are copied from an azure application and are needed to use the `Join` functionality
+
+## Sentry API
+
+* `SENTRY_TOKEN: str`
+* `SENTRY_URI: str`
+  * Used for implementing error tracking with [Sentry](https://sentry.io)
+
+## Handler
+
+* `dev: bool`
+  * Whether or not to use the dev branch instead of the master branch
+* `target: str = "scanner" | "bot" | "rescanner"`
+  * What the handler should launch
+* `autoupdate: bool`
+  * Should the handler keep itself up to date
